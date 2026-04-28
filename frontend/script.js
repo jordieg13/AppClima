@@ -13,7 +13,7 @@ async function fetchWeather() {
     }
 
     try {
-        const response = await fetch(`http://localhost:3000/api/weather?city=${encodeURIComponent(searchInput)}`);
+        const response = await fetch(`/api/weather?city=${encodeURIComponent(searchInput)}`);
 
         if (!response.ok) {
             throw new Error("Error al obtener el clima");
